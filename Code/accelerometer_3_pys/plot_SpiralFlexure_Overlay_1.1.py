@@ -67,7 +67,7 @@ ARM_ANGLES = (120, 180, 270, 360)
 # or full Windows path, e.g. 120: r'C:\data\..._120F_...csv'.
 CSV_FILES = {120: '', 180: '', 270: '', 360: ''}
 TARGET_PEAK_G = 1.0
-TEST_DATE_LABEL = '10_17_2026'   # Label requested for this comparison image.
+TEST_DATE_LABEL = '11_3_2026 0.30kg'   # Label requested for this comparison image.
 FREQUENCY_STEP_HZ = 5.0         # Set to the frequency increment of your sweeps.
 SHAKER_VERTICAL_AXIS = 'Y'      # Wall-facing shaker: planar X/Z; bath planar X/Y.
 MIN_SAMPLES = 20
@@ -75,7 +75,7 @@ MIN_SHAKER_PLANAR_G = 0.001     # Omit ratios below this denominator; never clam
 DRIVE_TOLERANCE = 1e-7
 SHAKER_LIGHTENING = 0.40        # Mix source color with 40% white.
 DPI = 240
-ZOOM_MAX_G = 0.2
+ZOOM_MAX_G = 0.6
 RMS_TO_SINE_PEAK = np.sqrt(2.0)
 THD_MAX_HARMONIC = 5
 THD_MAX_GAP_FACTOR = 1.5
