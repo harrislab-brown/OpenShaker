@@ -8,6 +8,10 @@ The project is designed to be reproducible and adaptable. This repository contai
   <img src="https://github.com/user-attachments/assets/2ca2f74b-889c-4a0c-a195-44dc1ee4f38b" alt="Assembled OpenShaker system" width="760">
 </p>
 
+### Interactive 3D assembly
+[Open the OpenShaker assembly — rotate and zoom](https://brown2066.autodesk360.com/shares/public/SH3a9e9QT2649a137be2190288776ad7ddd8)
+
+
 > [!WARNING]
 > OpenShaker combines moving hardware, a power amplifier, fabricated spring-steel flexures, power tools, and nearby liquids. Read the [safety guidance](https://github.com/harrislab-brown/OpenShaker/wiki/1.-Safety) before fabrication or operation. Inspect and tighten the assembly before every run, keep electronics dry, know how to stop the amplifier and software quickly, and begin new tests with conservative settings.
 
