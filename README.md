@@ -64,7 +64,7 @@ The comparison sweeps currently published in the wiki use the following configur
 | Threaded support rod | 110 mm long, 1/4 in diameter |
 | Standard bath | 100 mm, approximately 0.070 kg total moving bath mass |
 | Sensors | Two LSM6DS3 accelerometers on the bath assembly |
-| Example sweep | 25–300 Hz in 5 Hz increments, 5000 Hz sensor rate, 1.0 G peak target |
+| Example sweep | 25–300 Hz in 5 Hz increments, 3330 Hz sensor rate, 1.0 G peak target |
 
 
 ## Fabrication notes
