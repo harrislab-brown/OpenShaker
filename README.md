@@ -5,7 +5,7 @@ OpenShaker is a low-cost, flexure-guided vibration platform for fluid-mechanics 
 The project is designed to be reproducible and adaptable. This repository contains the 3D-print files, mechanical models, flexure geometry, control and analysis code, parts information, and build documentation needed to reproduce the current system.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7f919fe4-374f-42e0-b600-63f82a08b39d" alt="Assembled OpenShaker system" width="760">
+  <img src="https://github.com/user-attachments/assets/2ca2f74b-889c-4a0c-a195-44dc1ee4f38b" alt="Assembled OpenShaker system" width="760">
 </p>
 
 > [!WARNING]
